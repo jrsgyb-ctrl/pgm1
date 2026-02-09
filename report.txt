@@ -1,0 +1,10 @@
+Sort Name            File                           Swaps          Comparisons                Loops          NanoSeconds
+Insertion            1 (random)                   257,539              257,539              258,537           32,266,700 ns
+Insertion            2 (ascending)                      0                    0                  998               30,000 ns
+Insertion            3 (descending)               498,433              498,433              499,431           25,786,800 ns
+MergeSort            1 (random)                         0               10,699                9,965            4,286,900 ns
+MergeSort            2 (ascending)                      0                6,921                9,965              973,000 ns
+MergeSort            3 (descending)                     0                7,073                9,965            1,051,200 ns
+RadixSort            1 (random)                     3,996                    0               12,024            1,713,100 ns
+RadixSort            2 (ascending)                  3,996                    0               12,024              821,000 ns
+RadixSort            3 (descending)                 3,996                    0               12,024            1,550,600 ns
